@@ -1,0 +1,6 @@
+{
+  "name": "AI Usage Tracker",
+  "content_in_root": false,
+  "render_readme": false,
+  "homeassistant": "2023.6.0"
+}

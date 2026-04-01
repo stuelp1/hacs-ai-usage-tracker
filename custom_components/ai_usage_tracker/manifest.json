@@ -1,0 +1,12 @@
+{
+  "domain": "ai_usage_tracker",
+  "name": "AI Usage Tracker",
+  "documentation": "https://github.com/YOUR_GITHUB/ha-ai-usage-tracker",
+  "issue_tracker": "https://github.com/YOUR_GITHUB/ha-ai-usage-tracker/issues",
+  "requirements": [],
+  "dependencies": [],
+  "codeowners": [],
+  "version": "0.0.1",
+  "iot_class": "cloud_polling",
+  "config_flow": true
+}

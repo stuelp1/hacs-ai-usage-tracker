@@ -1,0 +1,34 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "AI Usage Tracker – Provider auswählen",
+        "description": "Wähle den API-Anbieter aus, den du hinzufügen möchtest.\nUm mehrere Anbieter zu tracken, füge die Integration mehrmals hinzu.",
+        "data": {
+          "provider": "Anbieter"
+        }
+      },
+      "api_key": {
+        "title": "{provider_name} verbinden",
+        "description": "Gib deinen **{api_key_label}** ein.\n\n{api_key_description}",
+        "data": {
+          "api_key": "{api_key_label}"
+        }
+      },
+      "models": {
+        "title": "Modelle für {provider_name} auswählen",
+        "description": "Wähle die Modelle aus, für die du **eigene Sensoren** haben möchtest.\n\nAggregate Sensoren (Summe aller Modelle) werden immer erstellt.\nWenn du nichts auswählst, gibt es nur Gesamt-Sensoren.",
+        "data": {
+          "tracked_models": "Modelle mit eigenen Sensoren"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Ungültiger API-Key oder fehlende Berechtigung.",
+      "cannot_connect": "Verbindung fehlgeschlagen. Bitte Internetverbindung prüfen."
+    },
+    "abort": {
+      "already_configured": "Dieser Anbieter ist bereits konfiguriert."
+    }
+  }
+}

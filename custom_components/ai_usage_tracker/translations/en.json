@@ -1,0 +1,34 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "AI Usage Tracker – Select Provider",
+        "description": "Choose the API provider to add.\nTo track multiple providers, add the integration more than once.",
+        "data": {
+          "provider": "Provider"
+        }
+      },
+      "api_key": {
+        "title": "Connect {provider_name}",
+        "description": "Enter your **{api_key_label}**.\n\n{api_key_description}",
+        "data": {
+          "api_key": "{api_key_label}"
+        }
+      },
+      "models": {
+        "title": "Select models for {provider_name}",
+        "description": "Choose the models you want **individual sensors** for.\n\nAggregate sensors (sum across all models) are always created.\nIf you select nothing, only aggregate sensors will be created.",
+        "data": {
+          "tracked_models": "Models with individual sensors"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid API key or insufficient permissions.",
+      "cannot_connect": "Connection failed. Please check your internet connection."
+    },
+    "abort": {
+      "already_configured": "This provider is already configured."
+    }
+  }
+}
